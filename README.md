@@ -29,20 +29,13 @@ their seconds equivalents in `CREDITS_AND_MODIFICATIONS.txt` (20 game ticks =
 
 Flight uses explicit client key-state packets and server-side player tick
 processing. Horizontal movement accelerates relative to player yaw and is
-capped per wing tier. Inventory icons use the Terraria item sprites supplied
-with the assets, rather than the 3D back-model texture.
+capped per wing tier. 
 
 ## Build
 
 Build with JDK 8: `gradlew.bat build`.
 
-
-
-## Configuration
-
-`flight.loseFlightPowerOnHit` is read during mod startup. After changing it,
-fully restart Minecraft. When disabled, TCWings will not deplete flight fuel
-on damage; normal Minecraft damage knockback can still affect movement.
+.
 
 ## Credits and asset licensing
 
