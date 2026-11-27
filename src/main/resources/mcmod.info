@@ -1,0 +1,10 @@
+[ {
+  "modid": "tcwings",
+  "name": "TC Wings",
+  "description": "Attachable limited-flight wings for Minecraft 1.12.2.",
+  "version": "${version}",
+  "mcversion": "${mcversion}",
+  "authorList": ["TC Wings contributors", "Westernat", "Deivisss"],
+  "credits": "Terra Curio: Westernat. Wing Models: Deivisss. See CREDITS_AND_MODIFICATIONS.txt and ASSET_ATTRIBUTION.txt.",
+  "dependencies": []
+} ]

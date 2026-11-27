@@ -1,0 +1,18 @@
+TC Wings asset attribution
+
+Credits:
+- Westernat — Terra Curio (source project for reused wing assets).
+- Deivisss — Wing Models.
+
+The wing geometry JSON files and wing texture PNG files are reused/adapted from
+the user-provided Terra Curio 1.3.3 JAR. The original project credits Westernat.
+The supplied Terra Curio project identifies its license as LGPL-3.0-only;
+retain this notice and the applicable LGPL terms when redistributing derived
+assets. No Terra Curio Java class files were copied.
+
+The Fledgling Wings model and textures are also taken from the user-provided
+TerraCurio-forge-1.3.3-1.20.1.jar (Terra Curio 1.3.3, Minecraft 1.20.1).
+Geometry and textures are reused as supplied; TCWings adapts them to its Forge
+1.12.2 renderer.
+
+Wing model credit: Deivisss.

@@ -1,0 +1,81 @@
+TC Wings 1.12.2 — Credits and modification notes
+=================================================
+
+Credits
+-------
+
+- Westernat — Terra Curio, the source project credited for the reused wing assets.
+- Deivisss — Wing Models.
+
+Asset attribution
+-----------------
+
+Wing geometry and wing texture assets in this project are reused/adapted from the
+user-provided Terra Curio 1.3.3 (Minecraft 1.20.1) JAR. The project credits
+Westernat. The Fledgling Wings model and textures are also taken from that
+provided Terra Curio JAR and adapted to TCWings' Forge 1.12.2 renderer.
+
+Wing model credit: Deivisss.
+
+The supplied Terra Curio project identifies its license as LGPL-3.0-only.
+Retain the applicable license and notices when redistributing those derived
+assets. No Terra Curio Java class files are copied into this project.
+
+Modifications in TC Wings
+-------------------------
+
+1. Accessory scope
+   - The broader set of accessories from the source project is not included
+     here. TC Wings retains the wing items; other accessory items/content have
+     been removed from this port.
+
+2. Chestplate attachment
+   - Wings are not equipped as standalone accessory-slot items.
+   - Craft one wing item together with one chestplate in a crafting grid to
+     attach that wing to the chestplate.
+   - The resulting chestplate retains its normal item and armor properties and
+     stores the attached wing type.
+   - Use shears with an attached chestplate in the crafting grid to remove the
+     wings. The shears take durability damage.
+
+3. Flight-time adjustments
+   - Flight duration is stored in Minecraft game ticks (20 ticks = 1 second).
+   - The current values below are taken from WingFlightLogic.stats() in this
+     source tree. They are the powered-flight fuel durations, not total time
+     airborne; gliding can continue after powered flight is exhausted.
+
+   Wing group                                      Ticks     Seconds
+   ------------------------------------------------------------------
+   Fledgling Wings                                  19        0.95
+   Angel Wings, Demon Wings                         67        3.35
+   Fairy Wings, Fin Wings, Frozen Wings,
+     Harpy Wings                                    87        4.35
+   Betsy's Wings, Empress Wings                    100        5.00
+   Leaf Wings, Bat Wings, Bee Wings,
+     Butterfly Wings, Flame Wings                  107        5.35
+   Beetle Wings, Bone Wings, Mothron Wings,
+     Spectre Wings                                 113        5.65
+   Steampunk Wings, Spooky Wings, Tattered Wings,
+     Festive Wings, Fishron Wings, Nebula Mantle,
+     Solar Wings, Stardust Wings                   120        6.00
+
+   - Any wing name not matched by a specific entry uses the fallback of
+     113 ticks (5.65 seconds).
+
+4. Flight behavior
+   - Holding Jump while airborne consumes powered-flight time.
+   - Once powered-flight fuel is exhausted, holding Jump allows controlled
+     gliding; releasing Jump allows normal falling.
+   - Landing refills the shared flight fuel. Changing wing types does not
+     grant fresh fuel in midair; the remaining fuel is retained, capped if the
+     newly equipped wing has a shorter maximum duration.
+   - Betsy's Wings and Nebula Mantle support hovering with Sneak + Jump.
+
+5. Other implementation notes
+   - The source targets Minecraft Forge 1.12.2 and Java 8.
+   - Wing inventory icons use Terraria-style item sprites included in the
+     supplied assets; the 3D wing models are rendered separately.
+   - The current horizontal speed scale and sprint bonus are defined in
+     WingFlightLogic.java. Consult that file for the exact values.
+
+This document describes the modifications present in this source archive.
