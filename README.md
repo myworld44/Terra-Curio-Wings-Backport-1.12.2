@@ -36,8 +36,7 @@ with the assets, rather than the 3D back-model texture.
 
 Build with JDK 8: `gradlew.bat build`.
 
-This source package has not been compiled or game-tested as part of preparing
-this credits update.
+
 
 ## Configuration
 
